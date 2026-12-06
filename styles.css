@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #233446;
+  background: #f4f7fc;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.page {
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  color: #2c3e50;
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.search,
+.entry-card {
+  padding: 1.25rem;
+  border: 1px solid #e0e7ef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.search {
+  margin-bottom: 1rem;
+}
+
+.search label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.search-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+input,
+button {
+  min-height: 44px;
+  border: 1px solid #b8c6d6;
+  border-radius: 7px;
+  font: inherit;
+}
+
+input {
+  flex: 1 1 230px;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+}
+
+button {
+  padding: 0.45rem 1rem;
+  border-color: #2478ad;
+  background: #2980b9;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #1f6695;
+}
+
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #f1c40f;
+  outline-offset: 2px;
+}
+
+button.secondary {
+  border-color: #aab7c4;
+  background: #eef2f6;
+  color: #233446;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.message {
+  min-height: 1.5em;
+  margin: 0.4rem 0 0;
+  color: #526579;
+}
+
+.entry-number {
+  margin: 0 0 1rem;
+  color: #526579;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: right;
+}
+
+.field {
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.field:last-of-type {
+  margin-bottom: 0;
+}
+
+.field h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.field p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.arabic {
+  font-family: Tahoma, Arial, sans-serif;
+  text-align: right;
+  font-size: 1.15rem;
+}
+
+summary {
+  color: #17618f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pagination button {
+  min-width: 110px;
+}
+
+.empty-state,
+.error {
+  padding: 1rem;
+  color: #8d2d24;
+  text-align: center;
+}
+
+.error {
+  border: 1px solid #efb4ad;
+  border-radius: 8px;
+  background: #fff4f2;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem 0.75rem;
+  }
+
+  .search,
+  .entry-card {
+    padding: 1rem;
+  }
+
+  .search-controls button {
+    flex: 1 1 auto;
+  }
+}
